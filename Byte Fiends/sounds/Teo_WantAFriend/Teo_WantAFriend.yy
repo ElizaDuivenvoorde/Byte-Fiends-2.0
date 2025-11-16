@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Teo_WantAFriend",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":3.8904762,
+  "exportDir":"",
+  "name":"Teo_WantAFriend",
+  "parent":{
+    "name":"TNice",
+    "path":"folders/Extensions/Sounds/Voice Lines/Teo/TNice.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Teo_WantAFriend.wav",
+  "volume":1.0,
+}

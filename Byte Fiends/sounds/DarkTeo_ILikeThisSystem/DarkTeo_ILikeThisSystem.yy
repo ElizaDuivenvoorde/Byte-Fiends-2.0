@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"DarkTeo_ILikeThisSystem",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":5.9791384,
+  "exportDir":"",
+  "name":"DarkTeo_ILikeThisSystem",
+  "parent":{
+    "name":"TDark",
+    "path":"folders/Extensions/Sounds/Voice Lines/Teo/TDark.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"DarkTeo_ILikeThisSystem.wav",
+  "volume":1.0,
+}

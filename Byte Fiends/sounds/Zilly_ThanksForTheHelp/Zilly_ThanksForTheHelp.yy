@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Zilly_ThanksForTheHelp",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":1.2720182,
+  "exportDir":"",
+  "name":"Zilly_ThanksForTheHelp",
+  "parent":{
+    "name":"Zilly",
+    "path":"folders/Extensions/Sounds/Voice Lines/Zilly.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Zilly_ThanksForTheHelp.mp3",
+  "volume":1.0,
+}

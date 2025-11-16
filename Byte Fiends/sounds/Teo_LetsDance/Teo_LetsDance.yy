@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Teo_LetsDance",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":1.5003401,
+  "exportDir":"",
+  "name":"Teo_LetsDance",
+  "parent":{
+    "name":"TNice",
+    "path":"folders/Extensions/Sounds/Voice Lines/Teo/TNice.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Teo_LetsDance.wav",
+  "volume":1.0,
+}

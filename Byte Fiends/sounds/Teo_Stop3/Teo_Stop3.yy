@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Teo_Stop3",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":1.6683446,
+  "exportDir":"",
+  "name":"Teo_Stop3",
+  "parent":{
+    "name":"Stop",
+    "path":"folders/Extensions/Sounds/Voice Lines/Teo/TNice/Stop.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Teo_Stop3.wav",
+  "volume":1.0,
+}

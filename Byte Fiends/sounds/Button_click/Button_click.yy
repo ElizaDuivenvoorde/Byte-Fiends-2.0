@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Button_click",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.030861678,
+  "exportDir":"",
+  "name":"Button_click",
+  "parent":{
+    "name":"Sound Effects",
+    "path":"folders/Extensions/Sounds/Sound Effects.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Button_click.wav",
+  "volume":1.0,
+}

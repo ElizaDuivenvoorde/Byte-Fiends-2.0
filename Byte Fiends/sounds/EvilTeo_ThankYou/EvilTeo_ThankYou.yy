@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"EvilTeo_ThankYou",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":2.7082767,
+  "exportDir":"",
+  "name":"EvilTeo_ThankYou",
+  "parent":{
+    "name":"TEvil",
+    "path":"folders/Extensions/Sounds/Voice Lines/Teo/TEvil.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"EvilTeo_ThankYou.wav",
+  "volume":1.0,
+}

@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"DarkTeo_BodyEnding",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":6.390045,
+  "exportDir":"",
+  "name":"DarkTeo_BodyEnding",
+  "parent":{
+    "name":"TDark",
+    "path":"folders/Extensions/Sounds/Voice Lines/Teo/TDark.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"DarkTeo_BodyEnding.wav",
+  "volume":1.0,
+}
