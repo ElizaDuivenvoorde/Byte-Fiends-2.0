@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Player_Hi_Zilly",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":2.9721541,
+  "exportDir":"",
+  "name":"Player_Hi_Zilly",
+  "parent":{
+    "name":"Player",
+    "path":"folders/Extensions/Sounds/Voice Lines/Player.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Player_Hi_Zilly.wav",
+  "volume":1.0,
+}

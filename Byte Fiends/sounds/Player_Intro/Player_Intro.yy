@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Player_Intro",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":8.637823,
+  "exportDir":"",
+  "name":"Player_Intro",
+  "parent":{
+    "name":"Player",
+    "path":"folders/Extensions/Sounds/Voice Lines/Player.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Player_Intro.wav",
+  "volume":1.0,
+}
