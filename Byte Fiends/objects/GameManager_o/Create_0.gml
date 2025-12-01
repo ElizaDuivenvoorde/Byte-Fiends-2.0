@@ -37,7 +37,7 @@ money = 0; // player's accumulated moneies
 current_room = gameRoom.startHome; // which game maker room we are currently in
 game_state = 0; // plot progress tracker ***can change to an enum***
 selected_char = characterSelected.teo; //currently selected character 
-unlocksUnlocked = false; //flag for whether the player has unlocked the vending machine room
+unlocks_unlocked = false; //flag for whether the player has unlocked the vending machine room
 }
 else 
 {
